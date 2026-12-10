@@ -1,0 +1,66 @@
+{
+  "classes": [
+    "corba__mercimek",
+    "corba__ezogelin",
+    "corba__yayla",
+    "yardimci__pirinc_pilavi",
+    "yardimci__bulgur_pilavi",
+    "yardimci__makarna",
+    "ana__etli_sulu_yemek",
+    "ana__fasulye",
+    "ana__kofte",
+    "yan__salata",
+    "yan__ekmek",
+    "yan__ayran",
+    "corba__diger",
+    "ana__diger",
+    "yardimci__diger",
+    "tatli__diger",
+    "yan__diger"
+  ],
+  "temperature": 0.8641164547275226,
+  "thresholds": {
+    "tau": 0.675,
+    "pair_min": 0.1,
+    "cat_tau": 0.5
+  },
+  "threshold_selection": {
+    "method": "Dogrulama kumesinde tau x pair_min izgara taramasi; ortalama karar skorunu maksimize eden deger (bilinen: dogru=1, kararsiz-icinde=0.5; diger: taninamadi=1).",
+    "val_result": {
+      "tau": 0.675,
+      "pair_min": 0.1,
+      "cat_tau": 0.5,
+      "mean_decision_score": 0.8571428571428571,
+      "known_recognized_correct": 0.8402777777777778,
+      "known_ambiguous_rate": 0.006944444444444444,
+      "known_unknown_rate": 0.125,
+      "accuracy_when_recognized": 0.937984496124031,
+      "other_rejected_rate": 0.95,
+      "coverage": 0.5758928571428571
+    }
+  },
+  "display_names": {
+    "corba__mercimek": "Mercimek Çorbası",
+    "corba__ezogelin": "Ezogelin Çorbası",
+    "corba__yayla": "Yayla Çorbası",
+    "yardimci__pirinc_pilavi": "Pirinç Pilavı",
+    "yardimci__bulgur_pilavi": "Bulgur Pilavı",
+    "yardimci__makarna": "Makarna",
+    "ana__etli_sulu_yemek": "Etli Sulu Yemek",
+    "ana__fasulye": "Kuru Fasulye / Nohut",
+    "ana__kofte": "Köfte",
+    "yan__salata": "Salata",
+    "yan__ekmek": "Ekmek",
+    "yan__ayran": "Ayran",
+    "corba__diger": "Çorba (diğer)",
+    "ana__diger": "Ana Yemek (diğer)",
+    "yardimci__diger": "Yardımcı Yemek (diğer)",
+    "tatli__diger": "Tatlı (diğer)",
+    "yan__diger": "Yan Ürün (diğer)",
+    "corba": "Çorba",
+    "ana": "Ana Yemek",
+    "yardimci": "Yardımcı Yemek",
+    "tatli": "Tatlı",
+    "yan": "Yan Ürün"
+  }
+}

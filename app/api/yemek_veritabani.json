@@ -1,0 +1,818 @@
+{
+  "surum": "2026-12-07",
+  "aciklama": "Yemek tanıma projesi reçete/alerjen veritabanı. Anahtarlar modelin class çıktısıyla aynıdır.",
+  "durum_kodlari": {
+    "kesin": "İncelenen tüm kaynaklarda var",
+    "bazi_tariflerde": "Kaynaklar arasında fark var",
+    "cesitte_bagli": "Sade tarifte yok, bazı çeşitlerde var; personele sorulmalı"
+  },
+  "alerjen_listesi": [
+    {
+      "no": 1,
+      "ad": "Gluten içeren tahıllar"
+    },
+    {
+      "no": 2,
+      "ad": "Kabuklular"
+    },
+    {
+      "no": 3,
+      "ad": "Yumurta"
+    },
+    {
+      "no": 4,
+      "ad": "Balık"
+    },
+    {
+      "no": 5,
+      "ad": "Yer fıstığı"
+    },
+    {
+      "no": 6,
+      "ad": "Soya"
+    },
+    {
+      "no": 7,
+      "ad": "Süt (laktoz dahil)"
+    },
+    {
+      "no": 8,
+      "ad": "Sert kabuklu yemişler"
+    },
+    {
+      "no": 9,
+      "ad": "Kereviz"
+    },
+    {
+      "no": 10,
+      "ad": "Hardal"
+    },
+    {
+      "no": 11,
+      "ad": "Susam"
+    },
+    {
+      "no": 12,
+      "ad": "Kükürt dioksit ve sülfitler"
+    },
+    {
+      "no": 13,
+      "ad": "Acı bakla"
+    },
+    {
+      "no": 14,
+      "ad": "Yumuşakçalar"
+    }
+  ],
+  "yemekler": {
+    "corba__mercimek": {
+      "ad": "Mercimek Çorbası",
+      "kategori": "Çorba",
+      "malzemeler": [
+        "ayçiçek yağı",
+        "kuru soğan",
+        "un",
+        "havuç",
+        "patates",
+        "tuz",
+        "karabiber",
+        "kırmızı veya sarı mercimek",
+        "su (et suyu tabletiyle)",
+        "sıvı yağ",
+        "tereyağı",
+        "kırmızı toz biber",
+        "kırmızı mercimek",
+        "su",
+        "un / tereyağı / et suyu"
+      ],
+      "alerjenler": [
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "bazi_tariflerde",
+          "gerekce": "MER-1'de un var (sayfaya göre isteğe bağlı); MER-2'de yok."
+        },
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "bazi_tariflerde",
+          "gerekce": "MER-1'de üzeri için tereyağı var; MER-2'de yok."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "MER-1",
+          "baslik": "En İyi Kıvam Onda: Mercimek Çorbası (Lokanta Usulü) Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/mercimek-corbasi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "MER-2",
+          "baslik": "Mercimek Çorbası Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/mercimek-corbasi-5",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "MER-3",
+          "baslik": "Mercimek Çorbası: Faydaları ve Sağlıklı Pişirme Önerileri",
+          "yayinci": "Acıbadem",
+          "url": "https://www.acibadem.com.tr/hayat/mercimek-corbasi/",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "corba__ezogelin": {
+      "ad": "Ezogelin Çorbası",
+      "kategori": "Çorba",
+      "malzemeler": [
+        "kırmızı mercimek",
+        "pirinç",
+        "ince bulgur",
+        "kuru soğan",
+        "sarımsak",
+        "su",
+        "un",
+        "domates salçası",
+        "biber salçası",
+        "sıvı yağ",
+        "bulgur",
+        "soğan",
+        "tereyağı",
+        "limon suyu",
+        "su veya et suyu",
+        "tuz"
+      ],
+      "alerjenler": [
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "kesin",
+          "gerekce": "Bulgur EZO-1, EZO-2 ve EZO-3'te var; EZO-1'de ayrıca un."
+        },
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "bazi_tariflerde",
+          "gerekce": "EZO-2 ve EZO-3'te tereyağı var; EZO-1'de yok."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "EZO-1",
+          "baslik": "Ezogelin Çorbası Tarifi",
+          "yayinci": "Milliyet",
+          "url": "https://www.milliyet.com.tr/ezogelin-corbasi-tarifi-pembenar-detay-corbalar-2239735/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "EZO-2",
+          "baslik": "Lokanta Usulü Ezogelin Çorbası Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/lokanta-usulu-ezogelin-corbasi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "EZO-3",
+          "baslik": "Ezogelin Çorbası (Klasik Ezogelin Tarifi)",
+          "yayinci": "Acıbadem",
+          "url": "https://www.acibadem.com.tr/hayat/ezogelin-corbasi/",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "corba__yayla": {
+      "ad": "Yayla Çorbası",
+      "kategori": "Çorba",
+      "malzemeler": [
+        "su",
+        "pirinç",
+        "un",
+        "yumurta sarısı",
+        "yoğurt",
+        "tuz",
+        "kuru nane",
+        "tereyağı",
+        "limon suyu",
+        "pul biber"
+      ],
+      "alerjenler": [
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "kesin",
+          "gerekce": "Yoğurt tüm kaynaklarda; YAY-1 ve YAY-2'de ayrıca tereyağı."
+        },
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "kesin",
+          "gerekce": "Un YAY-1, YAY-2 ve YAY-3'te var. YAY-2'ye göre buğday unu kullanılmazsa çorba glutensiz olur."
+        },
+        {
+          "no": 3,
+          "ad": "Yumurta",
+          "durum": "bazi_tariflerde",
+          "gerekce": "YAY-1 ve YAY-2'de yumurta sarısı var; YAY-3 yumurtasız versiyon da sunuyor."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "YAY-1",
+          "baslik": "Yayla çorbası tarifi",
+          "yayinci": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/kelebek/mucize-lezzetler/corbalar/yayla-corbasi-tarifi-43003941",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "YAY-2",
+          "baslik": "Tam Kıvamında: Yayla Çorbası",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/yayla-corbasi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "YAY-3",
+          "baslik": "Yoğurt (Yayla) Çorbası Tarifi: Yayla Çorbası Nasıl Yapılır?",
+          "yayinci": "Acıbadem",
+          "url": "https://www.acibadem.com.tr/hayat/yogurt-yayla-corbasi-tarifi/",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "yardimci__pirinc_pilavi": {
+      "ad": "Pirinç Pilavı",
+      "kategori": "Yardımcı Yemek",
+      "malzemeler": [
+        "pilavlık pirinç",
+        "sıcak su (veya tavuk suyu)",
+        "zeytinyağı",
+        "tereyağı",
+        "arpa şehriye",
+        "baldo pirinç",
+        "sıcak su veya tavuk suyu",
+        "sıvı yağ",
+        "tuz",
+        "şehriye",
+        "pirinç",
+        "limon suyu",
+        "sıcak su"
+      ],
+      "alerjenler": [
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "kesin",
+          "gerekce": "Tereyağı PIR-1, PIR-2 ve PIR-3'te var."
+        },
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "bazi_tariflerde",
+          "gerekce": "Arpa şehriye PIR-1 ve PIR-3'te var; PIR-2'de isteğe bağlı."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "PIR-1",
+          "baslik": "Tereyağlı Pilav Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/tereyagli-pilav/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "PIR-2",
+          "baslik": "Kusursuz pirinç pilavı tarifi: Tane tane dökülen lezzet",
+          "yayinci": "Cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/gurme/kusursuz-pirinc-pilavi-tarifi-tane-tane-dokulen-lezzet-2504527",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "PIR-3",
+          "baslik": "Şehriyeli Pirinç Pilavı Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/sehriyeli-pirinc-pilavi/",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "yardimci__bulgur_pilavi": {
+      "ad": "Bulgur Pilavı",
+      "kategori": "Yardımcı Yemek",
+      "malzemeler": [
+        "domates",
+        "soğan",
+        "sarımsak",
+        "zeytinyağı",
+        "pilavlık bulgur",
+        "salça (biber veya domates)",
+        "tuz",
+        "toz kırmızı biber",
+        "karabiber",
+        "su",
+        "kuru soğan",
+        "yeşil biber",
+        "domates salçası",
+        "biber salçası",
+        "tereyağı",
+        "sıcak su",
+        "tuz, karabiber, pul biber, kekik",
+        "sıvı yağ",
+        "sıcak su veya et suyu"
+      ],
+      "alerjenler": [
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "kesin",
+          "gerekce": "Bulgur BUL-1, BUL-2 ve BUL-3'te var."
+        },
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "bazi_tariflerde",
+          "gerekce": "Tereyağı BUL-2 ve BUL-3'te var; BUL-1'de yok."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "BUL-1",
+          "baslik": "Domatesli Bulgur Pilavı Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/domatesli-bulgur-pilavi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "BUL-2",
+          "baslik": "Bulgur pilavı tarifi, nasıl yapılır?",
+          "yayinci": "Haber7",
+          "url": "https://www.haber7.com/yasam/haber/3317496-bulgur-pilavi-tarifi-nasil-yapilir",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "BUL-3",
+          "baslik": "Lezzetin sırrı bu yöntemde: Lokanta usulü bulgur pilavı tarifi",
+          "yayinci": "Cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/gurme/lezzetin-sirri-bu-yontemde-lokanta-usulu-bulgur-pilavi-tarifi-2523268",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "yardimci__makarna": {
+      "ad": "Makarna",
+      "kategori": "Yardımcı Yemek",
+      "malzemeler": [
+        "makarna",
+        "tuz",
+        "domates",
+        "nane",
+        "karabiber",
+        "domates salçası",
+        "tereyağı",
+        "sıvı yağ",
+        "spagetti",
+        "zeytinyağı",
+        "sarımsak",
+        "salça (domates veya biber)",
+        "su",
+        "rendelenmiş peynir",
+        "kalem makarna",
+        "kuru nane",
+        "süt"
+      ],
+      "alerjenler": [
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "kesin",
+          "gerekce": "Makarna (buğday bazlı) tüm kaynaklarda var."
+        },
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "bazi_tariflerde",
+          "gerekce": "MAK-1'de tereyağı; MAK-2'de peynir (isteğe bağlı); MAK-3'te haşlama suyuna süt (isteğe bağlı)."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "MAK-1",
+          "baslik": "Salçalı Makarna Tarifi (baharatlı)",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/baharatli-salcali-makarna/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "MAK-2",
+          "baslik": "Salçalı Makarna Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/salcali-makarna/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "MAK-3",
+          "baslik": "Salça Soslu Makarna Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/salca-soslu-makarna/",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "ana__etli_sulu_yemek": {
+      "ad": "Etli Sulu Yemek",
+      "kategori": "Ana Yemek",
+      "malzemeler": [
+        "kuşbaşı dana eti",
+        "patates",
+        "soğan",
+        "biber salçası",
+        "su",
+        "zeytinyağı",
+        "tuz",
+        "karabiber",
+        "havuç",
+        "sarımsak",
+        "kuşbaşı et",
+        "domates salçası",
+        "bezelye",
+        "pul biber",
+        "tereyağı",
+        "sıvı yağ",
+        "sıcak su"
+      ],
+      "alerjenler": [
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "cesitte_bagli",
+          "gerekce": "Sade etli patates/bezelye tariflerinde yok (ESY-1, ESY-2, ESY-3); bazı çeşitlerde tereyağı kullanılıyor (ESY-5). Sınıf çok farklı yemekleri kapsıyor, içerik değişebilir."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "ESY-1",
+          "baslik": "Etli Patates Yemeği Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/etli-patates-yemegi",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "ESY-2",
+          "baslik": "Etli Patates Yemeği Tarifi",
+          "yayinci": "Arçelik (Mucize Lezzetler)",
+          "url": "https://www.arcelik.com.tr/blog/etli-patates-yemegi-tarifi",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "ESY-3",
+          "baslik": "Etli Bezelye Tarifi",
+          "yayinci": "Milliyet",
+          "url": "https://www.milliyet.com.tr/yemek/tarif/etli-bezelye-tarifi-6270190",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "ESY-4",
+          "baslik": "Patatesli Tas Kebabı Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/patatesli-tas-kebabi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "ESY-5",
+          "baslik": "Patatesli Kavurma Tarifi (çeşit notu için)",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/patatesli-kavurma/",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "ana__fasulye": {
+      "ad": "Kuru Fasulye / Nohut",
+      "kategori": "Ana Yemek",
+      "malzemeler": [
+        "kuru fasulye",
+        "soğan",
+        "sıvı yağ",
+        "tereyağı",
+        "domates salçası",
+        "kaynar su",
+        "kırmızı toz biber",
+        "karabiber",
+        "tuz",
+        "büyük soğan",
+        "salça",
+        "kuşbaşı et veya sucuk",
+        "dana kuşbaşı eti",
+        "kuru soğan",
+        "sarımsak",
+        "süt",
+        "nohut",
+        "kuşbaşı dana eti",
+        "biber salçası",
+        "su"
+      ],
+      "alerjenler": [
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "bazi_tariflerde",
+          "gerekce": "KFN-1 ve KFN-5'te tereyağı var; KFN-3'te fasulye ıslatma suyuna süt ekleniyor; KFN-2 ve KFN-4'te yok."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "KFN-1",
+          "baslik": "Güveçte Kuru Fasulye Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/guvecte-kuru-fasulye-2/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "KFN-2",
+          "baslik": "Modern Türk mutfağı yemek tarifleri: En popüler 10 Türk yemeği (Kuru fasulye)",
+          "yayinci": "Haberler.com",
+          "url": "https://www.haberler.com/haber/modern-turk-mutfagi-yemek-tarifleri-en-populer-10-20000922-haberi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "KFN-3",
+          "baslik": "Döküm Tencerede Etli Kuru Fasulye Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/dokum-tencerede-etli-kuru-fasulye/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "KFN-4",
+          "baslik": "Etli Nohut Yemeği Tarifi (nohut)",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/etli-nohut-yemegi-2/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "KFN-5",
+          "baslik": "Nohut Yemeği Tarifi (nohut)",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/nohut-yemegi/",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "ana__kofte": {
+      "ad": "Köfte",
+      "kategori": "Ana Yemek",
+      "malzemeler": [
+        "orta yağlı kıyma",
+        "bayat ekmek içi",
+        "kuru soğan",
+        "yumurta",
+        "kimyon",
+        "tuz",
+        "karabiber",
+        "köftelik kıyma",
+        "soğan",
+        "galeta unu",
+        "kıyma",
+        "sıvı yağ",
+        "kurutulmuş bayat ekmek",
+        "sarımsak",
+        "maydanoz",
+        "pul biber, karabiber, kimyon, tuz",
+        "dana döş kıyma",
+        "kuzu döş kıyma",
+        "bayat ekmek",
+        "süt",
+        "zeytinyağı",
+        "köfte baharı",
+        "kekik"
+      ],
+      "alerjenler": [
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "kesin",
+          "gerekce": "Bayat ekmek içi veya galeta unu KOF-1, KOF-2, KOF-3 ve KOF-4'te var."
+        },
+        {
+          "no": 3,
+          "ad": "Yumurta",
+          "durum": "kesin",
+          "gerekce": "Yumurta KOF-1, KOF-2, KOF-3 ve KOF-4'te var; KOF-1 sayfası yumurtasız da yapılabileceğini belirtiyor."
+        },
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "bazi_tariflerde",
+          "gerekce": "KOF-4'te ekmek sütle ıslatılıyor; diğer kaynaklarda yok."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "KOF-1",
+          "baslik": "Izgara Köfte Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/izgara-kofte/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "KOF-2",
+          "baslik": "Izgara Köfte Tarifi (2)",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/izgara-kofte-2/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "KOF-3",
+          "baslik": "Izgara köfte tarifi",
+          "yayinci": "Milliyet",
+          "url": "https://www.milliyet.com.tr/yemek/tarif/izgara-kofte-tarifi-2246910",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "KOF-4",
+          "baslik": "Kasap Köfte Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/kasap-kofte",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "yan__salata": {
+      "ad": "Salata",
+      "kategori": "Yan Ürün",
+      "malzemeler": [
+        "domates",
+        "salata (yeşillik)",
+        "havuç",
+        "mor lahana",
+        "marul",
+        "maydanoz",
+        "zeytinyağı",
+        "limon suyu",
+        "tuz",
+        "göbek marul",
+        "salatalık",
+        "kuru soğan",
+        "haşlanmış mısır",
+        "nar ekşisi",
+        "balzamik sirke",
+        "karabiber",
+        "ceviz içi",
+        "bulgur",
+        "ceviz"
+      ],
+      "alerjenler": [
+        {
+          "no": 8,
+          "ad": "Sert kabuklu yemişler",
+          "durum": "cesitte_bagli",
+          "gerekce": "İncelenen sade mevsim salatalarında (SAL-1, SAL-2, SAL-3) yok; cevizli çeşitlerde var (SAL-4, SAL-5)."
+        },
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "cesitte_bagli",
+          "gerekce": "Sade mevsim salatalarında yok; bulgurlu çeşitlerde var (SAL-5)."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "SAL-1",
+          "baslik": "Karışık Mevsim Salatası Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/karisik-mevsim-salatasi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "SAL-2",
+          "baslik": "Mısırlı Mevsim Salatası Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/misirli-mevsim-salatasi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "SAL-3",
+          "baslik": "Mevsim Salatası Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/mevsim-salatasi/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "SAL-4",
+          "baslik": "Narlı Cevizli Roka Salatası (çeşit notu için)",
+          "yayinci": "Milliyet",
+          "url": "https://www.milliyet.com.tr/narli-cevizli-roka-salatasi-pembenar-detay-salatalarvemezeler-1839062/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "SAL-5",
+          "baslik": "Narlı Sonbahar Salatası Tarifi (çeşit notu için)",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/narli-sonbahar-salatasi",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "yan__ekmek": {
+      "ad": "Ekmek",
+      "kategori": "Yan Ürün",
+      "malzemeler": [
+        "un",
+        "su",
+        "instant maya",
+        "tuz",
+        "toz şeker",
+        "yoğurt",
+        "susam",
+        "ılık su",
+        "zeytinyağı"
+      ],
+      "alerjenler": [
+        {
+          "no": 1,
+          "ad": "Gluten içeren tahıllar",
+          "durum": "kesin",
+          "gerekce": "Un tüm kaynaklarda var (buğday unu varsayıldı)."
+        },
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "bazi_tariflerde",
+          "gerekce": "EKM-2'de yoğurt var; EKM-1 ve EKM-3'te yok."
+        },
+        {
+          "no": 11,
+          "ad": "Susam",
+          "durum": "bazi_tariflerde",
+          "gerekce": "EKM-2'de susam var; EKM-1 ve EKM-3'te yok."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "EKM-1",
+          "baslik": "Ev Yapımı İki Temel Ekmek Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/evde-ekmek",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "EKM-2",
+          "baslik": "Evde Kolay Ekmek Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/evde-kolay-ekmek-2",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "EKM-3",
+          "baslik": "Evde somun ekmek nasıl yapılır?",
+          "yayinci": "Habertürk",
+          "url": "https://www.haberturk.com/evde-somun-ekmek-nasil-pisirilir-3866895",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    },
+    "yan__ayran": {
+      "ad": "Ayran",
+      "kategori": "Yan Ürün",
+      "malzemeler": [
+        "yoğurt",
+        "su",
+        "tuz",
+        "içilebilir su",
+        "süt",
+        "maden suyu"
+      ],
+      "alerjenler": [
+        {
+          "no": 7,
+          "ad": "Süt (laktoz dahil)",
+          "durum": "kesin",
+          "gerekce": "Yoğurt/süt AYR-1, AYR-2 ve AYR-3'te var."
+        }
+      ],
+      "kaynaklar": [
+        {
+          "id": "AYR-1",
+          "baslik": "Ayran Tarifi",
+          "yayinci": "Yemek.com",
+          "url": "https://yemek.com/tarif/ayran-3/",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "AYR-2",
+          "baslik": "KGP 231 Süt Teknolojisi: Ayran Üretimi (Fermente Süt Ürünleri Tebliği tanımı)",
+          "yayinci": "Ankara Üniversitesi Açık Ders",
+          "url": "https://acikders.ankara.edu.tr/mod/resource/view.php?id=98885",
+          "erisim_tarihi": "2026-12-07"
+        },
+        {
+          "id": "AYR-3",
+          "baslik": "Evde naneli ve sodalı ayran nasıl yapılır?",
+          "yayinci": "Sabah",
+          "url": "https://www.sabah.com.tr/roza/mutfak-sirlari/evde-naneli-ve-sodali-ayran-nasil-yapilir-puf-noktalariyla-tam-olculu-tarifler",
+          "erisim_tarihi": "2026-12-07"
+        }
+      ]
+    }
+  }
+}
